@@ -1,0 +1,16 @@
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\bin\Debug\net9.0-windows7.0\Thread Priority.exe
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\bin\Debug\net9.0-windows7.0\Thread Priority.deps.json
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\bin\Debug\net9.0-windows7.0\Thread Priority.runtimeconfig.json
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\bin\Debug\net9.0-windows7.0\Thread Priority.dll
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\bin\Debug\net9.0-windows7.0\Thread Priority.pdb
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread_Priority.frmTrackThread.resources
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.csproj.GenerateResource.cache
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.AssemblyInfoInputs.cache
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.AssemblyInfo.cs
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.csproj.CoreCompileInputs.cache
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.dll
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\refint\Thread Priority.dll
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.pdb
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\Thread Priority.genruntimeconfig.cache
+C:\Users\Faith\source\repos\Thread Priority\Thread Priority\obj\Debug\net9.0-windows7.0\ref\Thread Priority.dll
